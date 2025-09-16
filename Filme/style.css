@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background: url(Velozes.png) no-repeat;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #ff9900;
+}
+
+
+header {
+  background-color: #000000;
+  color: #ff0000;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  background-color: #ff0000;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: #cc0000;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+section h2 {
+  color: #ff0000;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sinopse {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.filmefoto {
+  max-width: 300px;
+  border: 3px solid #ff0000;
+  border-radius: 8px;
+}
+
+.sinopse-info p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+iframe {
+  border: 3px solid #ffffff;
+  border-radius: 8px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ff0000;
+  border-radius: 8px;
+  padding: 15px;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.curiosidade {
+  background-color: #f8f8f8;
+  border-left: 5px solid #ff0000;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+#contato p {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.foto img {
+  width: 200px;
+  border: 3px solid #000000;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
